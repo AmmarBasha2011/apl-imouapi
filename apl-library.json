@@ -1,0 +1,20 @@
+{
+  "name": "imouapi",
+  "package": "imouapi",
+  "version": "1.0.0",
+  "title": "مكتبة imouapi للغة APL",
+  "description": "مكتبة imouapi للغة APL. كلمات عربية للغة APL تلف حزمة imouapi.",
+  "entry": "imouapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "imouapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "imouapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-imouapi"
+}
